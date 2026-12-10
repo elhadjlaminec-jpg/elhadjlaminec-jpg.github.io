@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Hadji Lamine Camara – Portfolio</title>
+  <meta name="description" content="Portfolio d'El Hadji Lamine Camara, étudiant en Bachelor Informatique et Développement à l'IPSSI, à la recherche d'un stage de 2 mois dès le 31 mai 2027.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- En-tête et menu -->
+  <header class="entete">
+    <a href="#accueil" class="logo">Lamine<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Accueil -->
+  <section id="accueil" class="accueil">
+    <img src="https://github.com/elhadjlaminec-jpg.png" alt="Photo d'El Hadji Lamine Camara" class="photo">
+    <div>
+      <p class="petit">Bonjour, je suis</p>
+      <h1>El Hadji Lamine Camara</h1>
+      <p class="sous-titre">Étudiant en Bachelor Informatique et Développement à l'IPSSI</p>
+      <p class="dispo">🎯 Je recherche un <strong>stage de 2 mois à partir du 31 mai 2027</strong> en support informatique ou en développement web.</p>
+      <div class="boutons">
+        <a href="#projets" class="btn">Voir mes projets</a>
+        <a href="#contact" class="btn btn-contour">Me contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos" class="section">
+    <h2>À propos</h2>
+    <p class="texte">
+      Après une expérience en cabinet comptable (Pyramide Audit, en alternance) puis comme commercial
+      chez Fitness Park, je me suis tourné vers l'informatique. J'y ai développé la rigueur, l'organisation
+      et le sens du service, des qualités utiles pour accompagner les utilisateurs et écrire du code propre.
+      Aujourd'hui, j'apprends le développement web et je réalise des projets personnels pour progresser.
+    </p>
+  </section>
+
+  <!-- Compétences -->
+  <section id="competences" class="section fond">
+    <h2>Compétences</h2>
+    <div class="grille">
+      <article class="carte">
+        <h3>💻 Développement web</h3>
+        <ul class="etiquettes">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>🗄️ Bases de données</h3>
+        <ul class="etiquettes">
+          <li>SQL</li><li>MySQL</li><li>phpMyAdmin</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>🐍 Programmation</h3>
+        <ul class="etiquettes">
+          <li>Python</li><li>Algorithmique</li><li>Git / GitHub</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>🛠️ Support informatique</h3>
+        <ul class="etiquettes">
+          <li>Windows</li><li>Installation de logiciels</li><li>Pack Office</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>🤝 Savoir-être</h3>
+        <ul class="etiquettes">
+          <li>Relation client</li><li>Rigueur</li><li>Organisation</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>🌍 Langues</h3>
+        <ul class="etiquettes">
+          <li>Français</li><li>Anglais B2</li><li>Espagnol A2</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets" class="section">
+    <h2>Projets</h2>
+    <div class="grille projets">
+      <article class="carte projet">
+        <div class="visuel visuel-pulsefit">Pulse<span>Fit</span></div>
+        <div class="contenu">
+          <h3>PulseFit – site d'une salle de sport</h3>
+          <p>Site vitrine d'une salle de sport fictive avec les offres, le planning des cours et un
+             simulateur de prix en JavaScript (formule, durée, remise étudiante).</p>
+          <ul class="etiquettes petites"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="liens">
+            <a href="https://elhadjlaminec-jpg.github.io/pulsefit/" target="_blank" rel="noopener">Voir le site ↗</a>
+            <a href="https://github.com/elhadjlaminec-jpg/pulsefit" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="carte projet">
+        <img class="visuel" src="https://raw.githubusercontent.com/elhadjlaminec-jpg/gestion-depenses/main/capture.png"
+             alt="Capture d'écran du gestionnaire de dépenses">
+        <div class="contenu">
+          <h3>Gestionnaire de dépenses</h3>
+          <p>Application web pour suivre ses dépenses : ajout, modification, suppression (CRUD),
+             totaux du mois et par catégorie calculés en SQL, requêtes préparées PDO.</p>
+          <ul class="etiquettes petites"><li>PHP</li><li>MySQL</li><li>SQL</li></ul>
+          <div class="liens">
+            <a href="https://github.com/elhadjlaminec-jpg/gestion-depenses" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="carte projet">
+        <div class="visuel visuel-portfolio">&lt;/&gt;</div>
+        <div class="contenu">
+          <h3>Ce portfolio</h3>
+          <p>Site d'une page, responsive, avec un menu pour téléphone et des animations
+             d'apparition en JavaScript. Hébergé gratuitement avec GitHub Pages.</p>
+          <ul class="etiquettes petites"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="liens">
+            <a href="https://github.com/elhadjlaminec-jpg/elhadjlaminec-jpg.github.io" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Parcours -->
+  <section id="parcours" class="section fond">
+    <h2>Parcours</h2>
+    <div class="colonnes">
+      <div>
+        <h3 class="titre-col">🎓 Formation</h3>
+        <ul class="frise">
+          <li><span class="date">Depuis 09/2026</span><strong>Bachelor Informatique et Développement (1re année)</strong>IPSSI, école d'informatique</li>
+          <li><span class="date">2024 – 2025</span><strong>BTS TP Manager d'Unité Marchande</strong>EBM Business School</li>
+          <li><span class="date">2023 – 2024</span><strong>BTS Comptabilité et Gestion</strong>Esup, Puteaux</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="titre-col">💼 Expérience</h3>
+        <ul class="frise">
+          <li><span class="date">09/2025 – 02/2026</span><strong>Commercial – Fitness Park</strong>Conseil, vente d'abonnements, fidélisation</li>
+          <li><span class="date">11/2023 – 08/2024</span><strong>Collaborateur comptable – Pyramide Audit</strong>Alternance : 30 dossiers, déclarations TVA, comptes annuels</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p class="texte centre">Une offre de stage ou une question ? Écris-moi, je réponds rapidement.</p>
+    <div class="contacts">
+      <a class="carte contact" href="mailto:camaralamine2004@outlook.com">✉️<span>camaralamine2004@outlook.com</span></a>
+      <a class="carte contact" href="https://www.linkedin.com/in/el-hadji-lamine-camara-1a5179292/" target="_blank" rel="noopener">💼<span>LinkedIn</span></a>
+      <a class="carte contact" href="https://github.com/elhadjlaminec-jpg" target="_blank" rel="noopener">🐙<span>GitHub</span></a>
+      <div class="carte contact">📍<span>Vanves (92), Île-de-France</span></div>
+    </div>
+  </section>
+
+  <footer class="pied">
+    <p>© <span id="annee"></span> El Hadji Lamine Camara · Site réalisé en HTML, CSS et JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
