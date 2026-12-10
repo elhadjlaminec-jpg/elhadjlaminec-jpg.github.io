@@ -81,8 +81,8 @@ a { color: var(--principal); }
 .projet { padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s; }
 .projet:hover { transform: translateY(-4px); }
 .visuel { width: 100%; height: 170px; object-fit: cover; object-position: top; display: flex; align-items: center; justify-content: center; font-size: 2.4rem; font-weight: 800; }
-.visuel-pulsefit { background: #1b1b1f; color: white; }
-.visuel-pulsefit span { color: #ff5a1f; }
+.visuel-pulsefit { background: linear-gradient(135deg, #0a0a0a 40%, #1d4ed8); color: white; border-bottom: 4px solid #e10600; }
+.visuel-pulsefit span { color: #e10600; }
 .visuel-portfolio { background: linear-gradient(135deg, var(--principal), #7c3aed); color: white; }
 .contenu { padding: 1.3rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: .8rem; flex: 1; }
 .liens { margin-top: auto; display: flex; gap: 1.2rem; font-weight: 600; }
