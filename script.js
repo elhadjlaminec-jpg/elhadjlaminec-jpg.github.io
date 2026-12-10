@@ -1,4 +1,4 @@
-// 1. Menu pour téléphone : ouvrir / fermer
+// menu sur telephone
 const burger = document.getElementById("burger");
 const menu = document.getElementById("menu");
 
@@ -7,29 +7,25 @@ burger.addEventListener("click", () => {
   burger.setAttribute("aria-expanded", ouvert);
 });
 
-// On referme le menu quand on clique sur un lien
 menu.querySelectorAll("a").forEach((lien) => {
-  lien.addEventListener("click", () => {
-    menu.classList.remove("ouvert");
-    burger.setAttribute("aria-expanded", false);
-  });
+  lien.addEventListener("click", () => menu.classList.remove("ouvert"));
 });
 
-// 2. L'année du pied de page se met à jour toute seule
+// annee du footer
 document.getElementById("annee").textContent = new Date().getFullYear();
 
-// 3. Les cartes apparaissent en douceur quand on fait défiler la page
-const elements = document.querySelectorAll(".carte, .frise li");
+// petite animation quand les blocs arrivent a l'ecran
+const elements = document.querySelectorAll(".bloc, .projet, .liste li");
 const observateur = new IntersectionObserver((entrees) => {
   entrees.forEach((entree) => {
     if (entree.isIntersecting) {
       entree.target.classList.add("visible");
-      observateur.unobserve(entree.target); // l'animation ne se joue qu'une fois
+      observateur.unobserve(entree.target);
     }
   });
 }, { threshold: 0.15 });
 
-elements.forEach((element) => {
-  element.classList.add("cache");
-  observateur.observe(element);
+elements.forEach((el) => {
+  el.classList.add("cache");
+  observateur.observe(el);
 });
