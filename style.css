@@ -115,3 +115,21 @@ a { color: white; }
   .accueil h1 { font-size: 2.2rem; }
   .colonnes { grid-template-columns: 1fr; }
 }
+
+/* fleche pour monter / descendre */
+.fleche {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: #e10600;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 50;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+.fleche:hover { background: #b00500; }
